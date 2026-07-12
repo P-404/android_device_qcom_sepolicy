@@ -421,3 +421,7 @@ attribute vendor_hal_display_capture_service_qti_server;
 attribute vendor_hal_ambient_data;
 attribute vendor_hal_ambient_data_client;
 attribute vendor_hal_ambient_data_server;
+# For BluetoothFmd
+attribute vendor_hal_bluetooth_fmd;
+attribute vendor_hal_bluetooth_fmd_client;
+attribute vendor_hal_bluetooth_fmd_server;
